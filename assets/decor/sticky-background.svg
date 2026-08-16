@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 200" preserveAspectRatio="none" role="img" aria-label="">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071b2f"/>
+      <stop offset=".55" stop-color="#123f63"/>
+      <stop offset="1" stop-color="#7b202b"/>
+    </linearGradient>
+  </defs>
+  <path d="M7 0h43v200H7L0 188V12Z" fill="url(#panel)"/>
+  <path d="M7 0v200" stroke="#f4d06f" stroke-width="2"/>
+  <path d="M11 8h34v184H11" fill="none" stroke="#8fe5ff" stroke-opacity=".24"/>
+</svg>
